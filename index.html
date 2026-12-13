@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Keshav Pathak — Digital Media Architect, Web Developer &amp; Tech Strategist | Muzaffarpur</title>
+<meta name="description" content="Official website of Keshav Pathak (Muzaffarpur, Bihar). News Editor at MRU INDIA TV, Digital Lead for Abotani TV, Operations Lead at a2eat.com, and Web &amp; App Developer at Manju Infotech.">
+<meta name="keywords" content="Keshav Pathak, Keshav Pathak Muzaffarpur, Keshav Pathak Web Developer, Keshav Pathak Digital Media, Keshav Kumar Pathak, digital media Muzaffarpur, web developer Bihar, Abotani TV, MRU INDIA TV, Manju Infotech">
+<meta name="author" content="Keshav Pathak">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="geo.region" content="IN-BR">
+<meta name="geo.placename" content="Muzaffarpur">
+<meta name="theme-color" content="#F5F7FA" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B0F14" media="(prefers-color-scheme: dark)">
+
+<!-- ============================================================
+     BEFORE PUBLISHING — replace these placeholders:
+     1) Domain: https://keshavpathak.github.io/  -> your live domain
+        (canonical, Open Graph, Twitter, JSON-LD below).
+     2) Portrait: assets/keshav-pathak.webp -> your real portrait
+        (880 x 1100 WebP). If absent, KP monogram fallback shows.
+     3) Social URLs marked REPLACE_WITH_... (YouTube "Nomadic
+        Bihari", LinkedIn, GitHub, Instagram) in JSON-LD sameAs
+        and the Contact social strip.
+     ============================================================ -->
+<link rel="canonical" href="https://keshavpathak.github.io/">
+
+<!-- Open Graph -->
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="Keshav Pathak">
+<meta property="og:title" content="Keshav Pathak — Digital Media Architect, Web Developer &amp; Tech Strategist | Muzaffarpur">
+<meta property="og:description" content="Official website of Keshav Pathak (Muzaffarpur, Bihar). News Editor at MRU INDIA TV, Digital Lead for Abotani TV, Operations Lead at a2eat.com, and Web &amp; App Developer at Manju Infotech.">
+<meta property="og:url" content="https://keshavpathak.github.io/">
+<meta property="og:image" content="https://keshavpathak.github.io/assets/keshav-pathak.webp">
+<meta property="og:image:alt" content="Keshav Pathak - Digital Media &amp; Web Developer in Muzaffarpur, Bihar">
+<meta property="og:locale" content="en_IN">
+<meta property="profile:first_name" content="Keshav">
+<meta property="profile:last_name" content="Pathak">
+<meta property="profile:username" content="IamKeshavPathak">
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@IamKeshavPathak">
+<meta name="twitter:creator" content="@IamKeshavPathak">
+<meta name="twitter:title" content="Keshav Pathak — Digital Media Architect, Web Developer &amp; Tech Strategist | Muzaffarpur">
+<meta name="twitter:description" content="Official website of Keshav Pathak (Muzaffarpur, Bihar). News Editor at MRU INDIA TV, Digital Lead for Abotani TV, Operations Lead at a2eat.com, and Web &amp; App Developer at Manju Infotech.">
+<meta name="twitter:image" content="https://keshavpathak.github.io/assets/keshav-pathak.webp">
+<meta name="twitter:image:alt" content="Keshav Pathak - Digital Media &amp; Web Developer in Muzaffarpur, Bihar">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A2540'/%3E%3Ctext x='32' y='43' font-family='Arial,sans-serif' font-size='27' font-weight='800' letter-spacing='-1' fill='%23FFFFFF' text-anchor='middle'%3EKP%3C/text%3E%3C/svg%3E">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Tailwind CSS Play CDN -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+if (window.tailwind) {
+  tailwind.config = {
+    darkMode: ['selector', '[data-theme="dark"]'],
+    theme: {
+      extend: {
+        fontFamily: { sans: ['Inter', 'system-ui', '-apple-system', 'Segoe UI', 'Roboto', 'sans-serif'] },
+        colors: { ink: 'var(--ink)', muted: 'var(--muted)', accent: 'var(--accent)', accent2: 'var(--accent2)' },
+        boxShadow: {
+          glass: '0 8px 32px rgba(16,42,80,.10), inset 0 1px 0 rgba(255,255,255,.55)',
+          glassLg: '0 24px 64px rgba(16,42,80,.16), inset 0 1px 0 rgba(255,255,255,.6)'
+        },
+        keyframes: {
+          floaty: { '0%,100%': { transform: 'translate(-50%,0)' }, '50%': { transform: 'translate(-50%,-8px)' } },
+          rise: { from: { opacity: '0', transform: 'translateY(18px)' }, to: { opacity: '1', transform: 'translateY(0)' } }
+        },
+        animation: { floaty: 'floaty 7s ease-in-out infinite', rise: 'rise .8s cubic-bezier(.22,1,.36,1) both' }
+      }
+    }
+  };
+}
+</script>
+
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest" defer></script>
+
+<!-- Structured data: Person + WebSite + FAQPage -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Person",
+      "@id": "https://keshavpathak.github.io/#person",
+      "name": "Keshav Pathak",
+      "alternateName": "Keshav Kumar Pathak",
+      "url": "https://keshavpathak.github.io/",
+      "image": "https://keshavpathak.github.io/assets/keshav-pathak.webp",
+      "jobTitle": "Digital Media Architect, News Editor & Web Developer",
+      "description": "Keshav Pathak is a digital media architect, news editor and full-stack web builder based in Muzaffarpur, Bihar, India. He is News Editor at MRU INDIA TV, Digital Lead for Abotani TV, leads district operations and platform architecture for a2eat.com in Muzaffarpur, and builds web services at Manju Infotech.",
+      "email": "mailto:keshavpathak259@gmail.com",
+      "telephone": "+91-8825362388",
+      "address": { "@type": "PostalAddress", "addressLocality": "Muzaffarpur", "addressRegion": "Bihar", "addressCountry": "IN" },
+      "knowsAbout": ["Technical SEO", "Web Development", "Digital Journalism", "WordPress", "Flutter", "Kotlin", "Hyperlocal Operations", "Brand Strategy"],
+      "worksFor": [
+        { "@type": "Organization", "name": "MRU INDIA TV" },
+        { "@type": "Organization", "name": "Abotani TV", "url": "https://abotanitv.in" },
+        { "@type": "Organization", "name": "Manju Infotech", "url": "https://manjuinfotech.in" },
+        { "@type": "Organization", "name": "a2eat.com", "url": "https://a2eat.com" }
+      ],
+      "affiliation": [
+        { "@type": "Organization", "name": "MRU INDIA TV" },
+        { "@type": "Organization", "name": "Abotani TV", "url": "https://abotanitv.in" },
+        { "@type": "Organization", "name": "Manju Infotech", "url": "https://manjuinfotech.in" },
+        { "@type": "Organization", "name": "a2eat.com", "url": "https://a2eat.com" }
+      ],
+      "sameAs": [
+        "https://x.com/IamKeshavPathak",
+        "https://keshaav-world.blogspot.com",
+        "https://www.facebook.com/keshaav.world/",
+        "https://www.youtube.com/@REPLACE_WITH_NOMADIC_BIHARI_HANDLE",
+        "https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME",
+        "https://github.com/REPLACE_WITH_GITHUB_USERNAME",
+        "https://www.instagram.com/REPLACE_WITH_INSTAGRAM_USERNAME"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://keshavpathak.github.io/#website",
+      "url": "https://keshavpathak.github.io/",
+      "name": "Keshav Pathak",
+      "publisher": { "@id": "https://keshavpathak.github.io/#person" },
+      "inLanguage": "en-IN"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://keshavpathak.github.io/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Who is Keshav Pathak?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Keshav Pathak (also Keshav Kumar Pathak) is a digital media architect, news editor and full-stack web builder based in Muzaffarpur, Bihar, India. He builds fast web platforms, newsroom ecosystems and hyperlocal commerce operations, and is associated with MRU INDIA TV, Abotani TV, a2eat.com and Manju Infotech." } },
+        { "@type": "Question", "name": "What digital media and web development services does Keshav Pathak offer?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Keshav Pathak offers website and web-app development, WordPress builds, Flutter and Kotlin mobile apps, technical SEO and entity/schema architecture, newsroom publishing systems, hosting and DNS setup, and digital brand systems for media houses, MSMEs and local businesses." } },
+        { "@type": "Question", "name": "Which platforms and media ventures is Keshav Pathak associated with?",
+          "acceptedAnswer": { "@type": "Answer", "text": "He is News Editor at MRU INDIA TV, leads digital media branding, web performance and automation for Abotani TV (abotanitv.in), runs district operations and platform architecture for a2eat.com in Muzaffarpur, and delivers web services, hosting and technical SEO through Manju Infotech (manjuinfotech.in)." } },
+        { "@type": "Question", "name": "How can I contact Keshav Pathak for web development, SEO, or media collaborations?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Message Keshav Pathak on WhatsApp at +91 8825362388 or email keshavpathak259@gmail.com. He is also on X as @IamKeshavPathak and writes at keshaav-world.blogspot.com." } }
+      ]
+    }
+  ]
+}
+</script>
+
+<style>
+  :root{
+    color-scheme: light;
+    --bg:#F5F7FA; --ink:#0A2540; --muted:#43566E; --accent:#0066CC; --accent2:#0B7A66;
+    --glass:rgba(255,255,255,.55); --glass-strong:rgba(255,255,255,.80);
+    --stroke:rgba(255,255,255,.65); --hairline:rgba(10,37,64,.12);
+    --orb1:#C9DFF7; --orb2:#CDEDE4; --orb3:#F3E8CF;
+    --chip:rgba(255,255,255,.65);
+  }
+  [data-theme="dark"]{
+    color-scheme: dark;
+    --bg:#0B0F14; --ink:#F2F6FB; --muted:#AEC0D4; --accent:#5CA8FF; --accent2:#2DD4BF;
+    --glass:rgba(22,30,42,.55); --glass-strong:rgba(24,33,47,.85);
+    --stroke:rgba(255,255,255,.16); --hairline:rgba(255,255,255,.12);
+    --orb1:#12325E; --orb2:#0C3B34; --orb3:#3A2E12;
+    --chip:rgba(255,255,255,.10);
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font-size:16px;line-height:1.65;
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    -webkit-font-smoothing:antialiased;transition:background .4s ease,color .4s ease}
+  h1,h2,h3{letter-spacing:-0.03em;line-height:1.12}
+  img{max-width:100%}
+  a{color:inherit}
+  button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+  :focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:8px}
+  ::selection{background:var(--accent);color:#fff}
+  .glass{background:var(--glass);-webkit-backdrop-filter:blur(20px) saturate(180%);backdrop-filter:blur(20px) saturate(180%);border:1px solid var(--stroke)}
+  .glass-strong{background:var(--glass-strong);-webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);border:1px solid var(--stroke)}
+  .card{transition:transform .45s cubic-bezier(.22,1,.36,1),box-shadow .45s ease,opacity .35s ease}
+  .card:hover{transform:translateY(-4px)}
+  .orb-wrap{position:fixed;inset:0;z-index:-1;overflow:hidden}
+  html,body{overflow-x:clip}
+  .orb{position:absolute;border-radius:9999px;filter:blur(70px);opacity:.75;pointer-events:none}
+  .navlink{transition:background .25s ease,color .25s ease}
+  .navlink:hover{background:var(--chip)}
+  .navlink.active{background:var(--ink);color:var(--bg)}
+  .tablink{transition:color .25s ease}
+  .tablink.active{color:var(--accent)}
+  .btn-primary{background:var(--accent);color:#fff;transition:transform .3s cubic-bezier(.22,1,.36,1),filter .3s ease}
+  [data-theme="dark"] .btn-primary{color:#06121F;font-weight:700}
+  .btn-primary:hover{transform:translateY(-2px);filter:brightness(1.07)}
+  /* Reveal: content is visible by default; animation only enhances. */
+  .reveal.in{animation:riseIn .7s cubic-bezier(.22,1,.36,1) both}
+  @keyframes riseIn{from{opacity:.25;transform:translateY(14px)}to{opacity:1;transform:none}}
+  .faq-panel{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.22,1,.36,1)}
+  .faq-panel>div{overflow:hidden}
+  .faq-item.open .faq-panel{grid-template-rows:1fr}
+  .faq-item .faq-chev{transition:transform .35s ease}
+  .faq-item.open .faq-chev{transform:rotate(180deg)}
+  .filter-btn{transition:background .25s ease,color .25s ease}
+  .filter-btn[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+  .venture-card.hide{display:none}
+  .portrait-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  #toast{position:fixed;left:50%;bottom:calc(104px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translate(-50%,16px);opacity:0;pointer-events:none;z-index:80;
+    transition:opacity .35s ease,transform .35s cubic-bezier(.22,1,.36,1)}
+  #toast.show{opacity:1;transform:translate(-50%,0)}
+  @media (min-width:768px){#toast{bottom:32px}}
+  .lucide{stroke-width:1.8}
+  @media (max-width:767px){
+    body{padding-bottom:calc(92px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)))}
+  }
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation:none!important;transition:none!important}
+  }
+</style>
+<script>
+  // Apply saved / system theme before first paint (no flash)
+  (function(){try{
+    var saved=localStorage.getItem('kp-theme');
+    var theme=saved||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+    document.documentElement.setAttribute('data-theme',theme);
+  }catch(e){}})();
+</script>
+</head>
+
+<body class="relative overflow-x-hidden">
+
+<!-- Ambient mesh orbs -->
+<div aria-hidden="true" class="orb-wrap fixed inset-0 -z-10 overflow-hidden">
+  <div class="orb" style="width:520px;height:520px;background:var(--orb1);top:-160px;left:-120px"></div>
+  <div class="orb" style="width:460px;height:460px;background:var(--orb2);top:32%;right:-180px"></div>
+  <div class="orb" style="width:420px;height:420px;background:var(--orb3);bottom:-180px;left:22%"></div>
+</div>
+
+<!-- ============ DESKTOP / TABLET: floating glass pill navbar ============ -->
+<header class="sticky top-3 z-50 px-3 sm:px-6">
+  <nav aria-label="Primary" class="glass-strong shadow-glass mx-auto flex max-w-5xl items-center gap-2 rounded-full py-2 pl-3 pr-2">
+    <a href="#home" class="flex min-h-[44px] items-center gap-2.5 rounded-full pr-2" aria-label="Keshav Pathak — home">
+      <!-- Flat geometric KP monogram (no gradients) -->
+      <svg width="36" height="36" viewBox="0 0 64 64" role="img" aria-label="KP monogram logo" class="shrink-0">
+        <rect width="64" height="64" rx="15" fill="#0A2540"/>
+        <text x="32" y="43" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-1" fill="#FFFFFF" text-anchor="middle">KP</text>
+      </svg>
+      <span class="text-[15px] font-bold tracking-tight">Keshav Pathak</span>
+    </a>
+    <div class="ml-auto hidden items-center gap-1 text-sm font-medium lg:flex">
+      <a class="navlink rounded-full px-3.5 py-2" href="#home">Home</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#about">About</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#ventures">Ventures</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#stack">Stack</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#tools">Tools</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#media">Media</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#faq">FAQ</a>
+      <a class="navlink rounded-full px-3.5 py-2" href="#contact">Contact</a>
+    </div>
+    <button id="themeToggle" type="button" aria-label="Toggle light and dark theme"
+      class="ml-auto flex h-11 w-11 items-center justify-center rounded-full lg:ml-2" style="background:var(--chip)">
+      <i data-lucide="moon" class="h-5 w-5" id="themeIconMoon"></i>
+      <i data-lucide="sun" class="hidden h-5 w-5" id="themeIconSun"></i>
+    </button>
+    <a href="https://wa.me/918825362388" target="_blank" rel="noopener"
+       class="btn-primary hidden min-h-[44px] items-center gap-2 rounded-full px-4 text-sm font-semibold sm:flex">
+      <i data-lucide="message-circle" class="h-4 w-4"></i> WhatsApp
+    </a>
+  </nav>
+</header>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section id="home" class="mx-auto max-w-6xl scroll-mt-28 px-5 pb-20 pt-12 sm:px-8 md:pt-20">
+    <div class="grid items-center gap-14 md:grid-cols-[1.15fr_.85fr]">
+      <div class="animate-rise">
+        <p class="glass shadow-glass inline-flex items-center gap-2 rounded-full px-4 py-2 text-[13px] font-semibold" style="color:var(--muted)">
+          <span class="h-2 w-2 shrink-0 rounded-full" style="background:var(--accent2)"></span>
+          Available for Web, Media &amp; Digital Growth Collaborations • Muzaffarpur, Bihar
+        </p>
+        <h1 class="mt-6 text-5xl font-extrabold sm:text-6xl lg:text-7xl">Keshav Pathak</h1>
+        <p class="mt-3 text-2xl font-bold leading-snug tracking-tight sm:text-4xl" style="color:var(--accent)">
+          Digital Media Architect, News Editor &amp; Full-Stack Web Builder
+        </p>
+        <p class="mt-6 max-w-xl text-lg" style="color:var(--muted)">
+          Building fast web platforms, newsroom ecosystems, hyperlocal commerce operations,
+          and grounded digital storytelling from Muzaffarpur, Bihar to across India.
+        </p>
+        <div class="mt-8 flex flex-wrap gap-3">
+          <a href="https://wa.me/918825362388" target="_blank" rel="noopener"
+             class="btn-primary flex min-h-[48px] items-center gap-2 rounded-full px-6 font-semibold shadow-glass">
+            <i data-lucide="message-circle" class="h-5 w-5"></i> Chat on WhatsApp
+          </a>
+          <a href="mailto:keshavpathak259@gmail.com"
+             class="glass shadow-glass flex min-h-[48px] items-center gap-2 rounded-full px-6 font-semibold">
+            <i data-lucide="mail" class="h-5 w-5"></i> Email Me
+          </a>
+          <button type="button" id="copyEmailBtn"
+             class="glass shadow-glass flex min-h-[48px] items-center gap-2 rounded-full px-6 font-semibold"
+             aria-label="Copy email address keshavpathak259@gmail.com">
+            <i data-lucide="copy" class="h-5 w-5"></i> Copy Email
+          </button>
+        </div>
+        <ul class="mt-9 flex flex-wrap gap-2 text-[13px] font-semibold" aria-label="Quick proof">
+          <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="newspaper" class="h-4 w-4" style="color:var(--accent)"></i>Digital News &amp; Media</li>
+          <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="smartphone" class="h-4 w-4" style="color:var(--accent)"></i>Web &amp; Mobile Apps</li>
+          <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="store" class="h-4 w-4" style="color:var(--accent)"></i>Hyperlocal Ops</li>
+          <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="trending-up" class="h-4 w-4" style="color:var(--accent)"></i>Technical SEO &amp; AI Marketing</li>
+        </ul>
+
+        <!-- Availability / Currently -->
+        <aside class="glass reveal shadow-glass mt-9 max-w-xl rounded-[1.75rem] p-6" aria-labelledby="availability-heading">
+          <h2 id="availability-heading" class="flex items-center gap-2.5 text-base font-bold">
+            <span class="relative flex h-3 w-3 shrink-0" aria-hidden="true">
+              <span class="absolute inline-flex h-full w-full animate-ping rounded-full opacity-60" style="background:var(--accent2)"></span>
+              <span class="relative inline-flex h-3 w-3 rounded-full" style="background:var(--accent2)"></span>
+            </span>
+            Available for new projects
+          </h2>
+          <dl class="mt-4 space-y-3.5 text-[15px]">
+            <div class="flex gap-3">
+              <dt class="w-24 shrink-0 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">Currently</dt>
+              <dd class="flex-1 font-medium">MRU INDIA TV daily newsroom · Abotani TV digital growth · a2eat.com Muzaffarpur operations</dd>
+            </div>
+            <div class="flex gap-3">
+              <dt class="w-24 shrink-0 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">Response</dt>
+              <dd class="flex-1 font-medium">Usually replies on WhatsApp within a few hours</dd>
+            </div>
+          </dl>
+          <a href="https://wa.me/918825362388" target="_blank" rel="noopener"
+             class="glass mt-5 inline-flex min-h-[44px] items-center gap-2 rounded-full px-5 text-sm font-semibold" style="color:var(--accent)">
+            <i data-lucide="message-circle" class="h-4 w-4"></i> Message on WhatsApp
+          </a>
+        </aside>
+      </div>
+
+      <div class="w-full">
+      <!-- Portrait slot: replace assets/keshav-pathak.webp with the real portrait.
+           If the file is missing, the KP monogram fallback below shows instead. -->
+      <figure class="relative mx-auto w-full max-w-sm animate-rise" style="animation-delay:.12s">
+        <div class="glass shadow-glassLg relative overflow-hidden rounded-[2rem] p-2.5">
+          <div class="relative overflow-hidden rounded-[1.6rem]" style="aspect-ratio:4/5;background:var(--chip)">
+            <div id="portraitFallback" class="absolute inset-0 hidden flex-col items-center justify-center gap-4" aria-hidden="true">
+              <svg width="120" height="120" viewBox="0 0 64 64">
+                <rect width="64" height="64" rx="15" fill="#0A2540"/>
+                <text x="32" y="43" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-1" fill="#FFFFFF" text-anchor="middle">KP</text>
+              </svg>
+              <p class="text-sm font-semibold tracking-wide" style="color:var(--muted)">KESHAV PATHAK</p>
+            </div>
+            <img src="data:image/webp;base64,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" width="880" height="1100" loading="eager" fetchpriority="high"
+                 alt="Keshav Pathak - Digital Media &amp; Web Developer in Muzaffarpur, Bihar"
+                 class="portrait-img"
+                 onerror="this.remove();var f=document.getElementById('portraitFallback');f.classList.remove('hidden');f.classList.add('flex');">
+          </div>
+        </div>
+        <figcaption class="glass-strong shadow-glass animate-floaty absolute -bottom-5 left-1/2 flex w-[88%] items-center gap-3 rounded-3xl px-5 py-3.5">
+          <i data-lucide="map-pin" class="h-5 w-5 shrink-0" style="color:var(--accent)"></i>
+          <span class="text-sm leading-snug"><strong>Keshav Pathak</strong><br>
+          <span style="color:var(--muted)">Digital Media &amp; Web Developer · Muzaffarpur</span></span>
+          <i data-lucide="badge-check" class="ml-auto h-5 w-5 shrink-0" style="color:var(--accent2)"></i>
+        </figcaption>
+      </figure>
+
+      <!-- Quick Facts -->
+      <aside class="glass reveal shadow-glass mx-auto mt-12 w-full max-w-sm rounded-[1.75rem] p-6" aria-labelledby="quick-facts-heading">
+        <h2 id="quick-facts-heading" class="flex items-center gap-2 text-base font-bold">
+          <i data-lucide="list-checks" class="h-5 w-5" style="color:var(--accent)"></i> Quick Facts
+        </h2>
+        <dl class="mt-3 text-[15px]">
+          <div class="flex gap-3 border-b py-3" style="border-color:var(--hairline)">
+            <dt class="flex w-28 shrink-0 items-start gap-2 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">
+              <i data-lucide="map-pin" class="mt-0.5 h-4 w-4 shrink-0" style="color:var(--accent)"></i>Based</dt>
+            <dd class="flex-1 font-medium">Muzaffarpur, Bihar, India</dd>
+          </div>
+          <div class="flex gap-3 border-b py-3" style="border-color:var(--hairline)">
+            <dt class="flex w-28 shrink-0 items-start gap-2 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">
+              <i data-lucide="languages" class="mt-0.5 h-4 w-4 shrink-0" style="color:var(--accent)"></i>Languages</dt>
+            <dd class="flex-1 font-medium">Hindi, English</dd>
+          </div>
+          <div class="flex gap-3 border-b py-3" style="border-color:var(--hairline)">
+            <dt class="flex w-28 shrink-0 items-start gap-2 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">
+              <i data-lucide="briefcase" class="mt-0.5 h-4 w-4 shrink-0" style="color:var(--accent)"></i>Roles</dt>
+            <dd class="flex-1 font-medium">News Editor · Web Developer · Digital Media Architect</dd>
+          </div>
+          <div class="flex gap-3 border-b py-3" style="border-color:var(--hairline)">
+            <dt class="flex w-28 shrink-0 items-start gap-2 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">
+              <i data-lucide="target" class="mt-0.5 h-4 w-4 shrink-0" style="color:var(--accent)"></i>Focus</dt>
+            <dd class="flex-1 font-medium">Newsrooms, Web Apps, Technical SEO</dd>
+          </div>
+          <div class="flex gap-3 pt-3">
+            <dt class="flex w-28 shrink-0 items-start gap-2 text-[13px] font-bold uppercase tracking-wide" style="color:var(--muted)">
+              <i data-lucide="users" class="mt-0.5 h-4 w-4 shrink-0" style="color:var(--accent)"></i>Open to</dt>
+            <dd class="flex-1 font-medium">Web, Media &amp; SEO collaborations</dd>
+          </div>
+        </dl>
+      </aside>
+      </div>
+    </div>
+
+    <!-- Stats strip: verified numbers only -->
+    <div class="mt-16">
+      <h2 class="sr-only">Keshav Pathak in numbers</h2>
+      <ul class="grid grid-cols-2 gap-4 lg:grid-cols-4" aria-label="Key numbers">
+        <li class="glass card reveal shadow-glass rounded-[1.75rem] p-5 sm:p-6">
+          <span class="flex h-11 w-11 items-center justify-center rounded-2xl" style="background:#0A2540;color:#fff"><i data-lucide="briefcase" class="h-5 w-5"></i></span>
+          <p class="mt-4 text-4xl font-extrabold tracking-tight">4</p>
+          <p class="mt-1 font-bold leading-snug">Active ventures led</p>
+          <p class="mt-1 text-sm leading-relaxed" style="color:var(--muted)">MRU INDIA TV · Abotani TV · a2eat.com · Manju Infotech</p>
+        </li>
+        <li class="glass card reveal shadow-glass rounded-[1.75rem] p-5 sm:p-6">
+          <span class="flex h-11 w-11 items-center justify-center rounded-2xl" style="background:#0E7A5F;color:#fff"><i data-lucide="newspaper" class="h-5 w-5"></i></span>
+          <p class="mt-4 text-4xl font-extrabold tracking-tight">2</p>
+          <p class="mt-1 font-bold leading-snug">Newsrooms run daily</p>
+          <p class="mt-1 text-sm leading-relaxed" style="color:var(--muted)">MRU INDIA TV + Abotani TV</p>
+        </li>
+        <li class="glass card reveal shadow-glass rounded-[1.75rem] p-5 sm:p-6">
+          <span class="flex h-11 w-11 items-center justify-center rounded-2xl" style="background:#B45309;color:#fff"><i data-lucide="calendar" class="h-5 w-5"></i></span>
+          <p class="mt-4 text-[22px] font-extrabold leading-[1.2] tracking-tight sm:text-3xl lg:text-4xl">Since 2018</p>
+          <p class="mt-1 font-bold leading-snug">Building in digital</p>
+          <p class="mt-1 text-sm leading-relaxed" style="color:var(--muted)">Manju Infotech established 2018</p>
+        </li>
+        <li class="glass card reveal shadow-glass rounded-[1.75rem] p-5 sm:p-6">
+          <span class="flex h-11 w-11 items-center justify-center rounded-2xl" style="background:#1D4ED8;color:#fff"><i data-lucide="layers" class="h-5 w-5"></i></span>
+          <p class="mt-4 text-4xl font-extrabold tracking-tight">4</p>
+          <p class="mt-1 font-bold leading-snug">Platforms shipped on</p>
+          <p class="mt-1 text-sm leading-relaxed" style="color:var(--muted)">Web · Android · Windows · Browser extensions</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section id="about" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="about-heading">
+    <div class="glass reveal shadow-glass rounded-[2rem] p-8 sm:p-12">
+      <h2 id="about-heading" class="text-3xl font-extrabold sm:text-4xl">About Keshav Pathak</h2>
+      <p class="mt-5 max-w-3xl text-[17px]" style="color:var(--muted)">
+        Keshav Pathak is a digital media architect, news editor and full-stack web builder from
+        <strong style="color:var(--ink)">Muzaffarpur, Bihar</strong>, working at the intersection of journalism,
+        technology and hyperlocal commerce. As News Editor at <strong style="color:var(--ink)">MRU INDIA TV</strong>,
+        he runs regional newsroom publishing and distribution; as Digital Lead for
+        <strong style="color:var(--ink)">Abotani TV</strong>, he drives web performance, automation and digital
+        branding for a Northeast India media initiative. In Muzaffarpur, he leads district operations and
+        platform architecture for <strong style="color:var(--ink)">a2eat.com</strong>, a hybrid food and kirana
+        marketplace, while through <strong style="color:var(--ink)">Manju Infotech</strong> he delivers web
+        services, hosting and technical SEO for businesses that need to be found and trusted online. His work
+        spans technical SEO, entity and schema architecture, Flutter and Kotlin apps, and AI-powered digital
+        marketing for media houses, MSMEs and local brands across India. Keshav
+        believes in free, open-source, self-hosted single-file web tools over bloated paid SaaS, and ships
+        browser-based creator and newsroom kits anyone can run. Beyond the build, he is a creative storyteller —
+        screenwriter, lyricist and student of history — grounding every platform he makes in the people and
+        places it serves.
+      </p>
+      <ul class="mt-7 flex flex-wrap gap-2 text-[13px] font-semibold" aria-label="Credentials">
+        <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="award" class="h-4 w-4" style="color:var(--accent2)"></i>DevFest Ranchi</li>
+        <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="shield-check" class="h-4 w-4" style="color:var(--accent2)"></i>OWASP Web Security CTF</li>
+        <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="cloud" class="h-4 w-4" style="color:var(--accent2)"></i>Google Cloud Study Jams</li>
+        <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="search-check" class="h-4 w-4" style="color:var(--accent2)"></i>Google Webmaster Conferences</li>
+        <li class="glass flex items-center gap-1.5 rounded-full px-3.5 py-1.5"><i data-lucide="sparkles" class="h-4 w-4" style="color:var(--accent2)"></i>AI-Powered Digital Marketing</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ VENTURES ============ -->
+  <section id="ventures" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="ventures-heading">
+    <div class="reveal max-w-2xl">
+      <h2 id="ventures-heading" class="text-3xl font-extrabold sm:text-4xl">Ventures &amp; Roles</h2>
+      <p class="mt-3" style="color:var(--muted)">Newsrooms, marketplaces and brand systems — filter by the kind of work.</p>
+    </div>
+
+    <div class="reveal mt-7 flex flex-wrap gap-2" role="group" aria-label="Filter ventures by category">
+      <button type="button" class="filter-btn glass min-h-[44px] rounded-full px-5 text-sm font-semibold" data-filter="all" aria-pressed="true">All</button>
+      <button type="button" class="filter-btn glass min-h-[44px] rounded-full px-5 text-sm font-semibold" data-filter="media" aria-pressed="false">Media &amp; News</button>
+      <button type="button" class="filter-btn glass min-h-[44px] rounded-full px-5 text-sm font-semibold" data-filter="tech" aria-pressed="false">Tech &amp; Web</button>
+      <button type="button" class="filter-btn glass min-h-[44px] rounded-full px-5 text-sm font-semibold" data-filter="operations" aria-pressed="false">Operations &amp; Brand</button>
+    </div>
+
+    <div class="mt-7 grid gap-5 md:grid-cols-6" id="ventureGrid">
+      <article class="venture-card glass card reveal shadow-glass rounded-[1.75rem] p-7 md:col-span-3" data-category="media">
+        <div class="flex items-start justify-between gap-3">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background:#0A2540;color:#fff"><i data-lucide="newspaper" class="h-6 w-6"></i></span>
+          <span class="glass rounded-full px-3 py-1 text-xs font-semibold">Media &amp; News</span>
+        </div>
+        <h3 class="mt-5 text-xl font-bold">MRU INDIA TV</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">News Editor &amp; Daily Content Writer</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Regional newsroom publishing end to end — daily story selection and writing, portal infrastructure, domain architecture and social distribution that keeps the edition fast and consistent.</p>
+      </article>
+
+      <article class="venture-card glass card reveal shadow-glass rounded-[1.75rem] p-7 md:col-span-3" data-category="media tech">
+        <div class="flex items-start justify-between gap-3">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background:#0E7A5F;color:#fff"><i data-lucide="tv" class="h-6 w-6"></i></span>
+          <span class="glass rounded-full px-3 py-1 text-xs font-semibold">Media &amp; Tech</span>
+        </div>
+        <h3 class="mt-5 text-xl font-bold">Abotani TV</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">Digital Media Branding, Web Performance &amp; Automation</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">A Northeast India MSME-registered media initiative under the Tony Koyu Foundation, founded by Dr. Tony Koyu. Keshav leads its digital branding and automation, including the Abotani TV Intern Welcome Kit Suite — ID and visiting cards, social DPs and covers, letters, delivered as a one-click .zip.</p>
+        <a href="https://abotanitv.in" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">
+          abotanitv.in <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </article>
+
+      <article class="venture-card glass card reveal shadow-glass rounded-[1.75rem] p-7 md:col-span-4" data-category="operations tech">
+        <div class="flex items-start justify-between gap-3">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background:#C2410C;color:#fff"><i data-lucide="utensils" class="h-6 w-6"></i></span>
+          <span class="glass rounded-full px-3 py-1 text-xs font-semibold">Operations &amp; Tech</span>
+        </div>
+        <h3 class="mt-5 text-xl font-bold">a2eat.com</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">District Operations &amp; Platform Architecture, Muzaffarpur</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">A hybrid food and kirana marketplace architected in four tiers — Super Admin, City Branch Admin running dark warehouses, Restaurant &amp; Hotel Vendor Admin, and Fleet Management — so hyperlocal commerce scales city by city.</p>
+        <a href="https://a2eat.com" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">
+          a2eat.com <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </article>
+
+      <article class="venture-card glass card reveal shadow-glass rounded-[1.75rem] p-7 md:col-span-2" data-category="tech">
+        <div class="flex items-start justify-between gap-3">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background:#1D4ED8;color:#fff"><i data-lucide="code-xml" class="h-6 w-6"></i></span>
+          <span class="glass rounded-full px-3 py-1 text-xs font-semibold">Tech &amp; Web</span>
+        </div>
+        <h3 class="mt-5 text-xl font-bold">Manju Infotech</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">Web Services, Hosting &amp; Revenue Initiatives</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Domains, hosting, B2B website builds and technical SEO that turn local businesses into findable, revenue-ready brands.</p>
+        <a href="https://manjuinfotech.in" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">
+          manjuinfotech.in <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </article>
+
+      <article class="venture-card glass card reveal shadow-glass rounded-[1.75rem] p-7 md:col-span-6" data-category="operations tech">
+        <div class="flex flex-col gap-5 sm:flex-row sm:items-start">
+          <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl" style="background:#5B21B6;color:#fff"><i data-lucide="layers" class="h-6 w-6"></i></span>
+          <div>
+            <div class="flex flex-wrap items-center gap-3">
+              <h3 class="text-xl font-bold">GENESIS ERP &amp; Digital Brand Systems</h3>
+              <span class="glass rounded-full px-3 py-1 text-xs font-semibold">Brand &amp; Tech</span>
+            </div>
+            <p class="mt-2 max-w-3xl text-[15px]" style="color:var(--muted)">Corporate identity systems, a B2B RFQ portal and Android rebranding across genesiserp.in and swiftvyapar.com — one coherent brand language from logo to login screen to Play Store listing.</p>
+            <div class="mt-3 flex flex-wrap gap-x-5">
+              <a href="https://genesiserp.in" target="_blank" rel="noopener" class="inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">genesiserp.in <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+              <a href="https://swiftvyapar.com" target="_blank" rel="noopener" class="inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">swiftvyapar.com <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+    <p id="filterStatus" class="sr-only" role="status" aria-live="polite"></p>
+  </section>
+
+  <!-- ============ STACK ============ -->
+  <section id="stack" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="stack-heading">
+    <div class="reveal max-w-2xl">
+      <h2 id="stack-heading" class="text-3xl font-extrabold sm:text-4xl">Stack</h2>
+      <p class="mt-3" style="color:var(--muted)">The tools behind the platforms — chosen for speed, crawlability and zero-build simplicity.</p>
+    </div>
+    <div class="mt-9 grid gap-5 md:grid-cols-3">
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#0A2540;color:#fff"><i data-lucide="monitor" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Web &amp; Frontend</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-[13px] font-semibold">
+          <li class="glass rounded-full px-3.5 py-1.5">HTML5</li>
+          <li class="glass rounded-full px-3.5 py-1.5">CSS3</li>
+          <li class="glass rounded-full px-3.5 py-1.5">JavaScript ES6+</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Tailwind CSS</li>
+          <li class="glass rounded-full px-3.5 py-1.5">WordPress</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Blogger</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Single-File CDN Web Apps</li>
+        </ul>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#0F766E;color:#fff"><i data-lucide="smartphone" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Mobile</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-[13px] font-semibold">
+          <li class="glass rounded-full px-3.5 py-1.5">Flutter</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Kotlin (Jetpack Compose)</li>
+        </ul>
+        <p class="mt-4 text-[15px]" style="color:var(--muted)">News and commerce apps built for Bharat's mobile-first audience — fast feeds, offline-friendly reading, small install size.</p>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#B45309;color:#fff"><i data-lucide="rocket" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Growth &amp; Infrastructure</h3>
+        <ul class="mt-4 flex flex-wrap gap-2 text-[13px] font-semibold">
+          <li class="glass rounded-full px-3.5 py-1.5">Technical SEO</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Entity &amp; Schema Architecture</li>
+          <li class="glass rounded-full px-3.5 py-1.5">AI-Powered Digital Marketing</li>
+          <li class="glass rounded-full px-3.5 py-1.5">Hosting &amp; DNS</li>
+          <li class="glass rounded-full px-3.5 py-1.5">RSS/API News Aggregators</li>
+        </ul>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ TOOLS / FREE RESOURCES ============ -->
+  <section id="tools" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="tools-heading">
+    <div class="reveal max-w-2xl">
+      <h2 id="tools-heading" class="text-3xl font-extrabold sm:text-4xl">Tools &amp; Free Resources</h2>
+      <p class="mt-3" style="color:var(--muted)">Free, open-source, self-hosted tools over bloated paid SaaS — everything below runs in your browser or on your own hosting, with no lock-in.</p>
+    </div>
+    <div class="mt-9 grid gap-5 md:grid-cols-3">
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#14532D;color:#C9E019"><i data-lucide="wrench" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Browser-Based Creator &amp; Newsroom Kits</h3>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Single-file kits for creators and newsrooms — e-paper design, image cards, welcome-kit generators and the TaniDoc/TaniLipi tools published on the Microsoft Store, Edge Add-ons and tanilipi.in.</p>
+        <a href="https://tanilipi.in" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">tanilipi.in <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#1D4ED8;color:#fff"><i data-lucide="braces" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Personal SEO &amp; Schema Blueprints</h3>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Copy-ready entity and structured-data blueprints — Person, ProfilePage, FAQPage and local-business schema — for ranking your own name and brand in Google.</p>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#9D174D;color:#fff"><i data-lucide="book-open" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Keshav's World Blog &amp; Guides</h3>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Practical guides on web building, SEO, newsroom systems and digital growth — written from live projects, not theory.</p>
+        <a href="https://keshaav-world.blogspot.com" target="_blank" rel="noopener" class="mt-4 inline-flex min-h-[40px] items-center gap-1.5 font-semibold" style="color:var(--accent)">keshaav-world.blogspot.com <i data-lucide="arrow-up-right" class="h-4 w-4"></i></a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ MEDIA ============ -->
+  <section id="media" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="media-heading">
+    <div class="reveal max-w-2xl">
+      <h2 id="media-heading" class="text-3xl font-extrabold sm:text-4xl">Media &amp; Storytelling</h2>
+      <p class="mt-3" style="color:var(--muted)">The creative side of the build — commentary, screenwriting and a lifelong study of Indic history.</p>
+    </div>
+    <div class="mt-9 grid gap-5 md:grid-cols-3">
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#B91C1C;color:#fff"><i data-lucide="youtube" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Nomadic Bihari</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">YouTube</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Commentary, travel and regional storytelling from Bihar — ground-level stories told the way people actually live them.</p>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#6D28D9;color:#fff"><i data-lucide="clapperboard" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">Screenwriting &amp; Lyrics</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">Indie Regional Storytelling</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Zero-budget guerrilla web-series writing and Hindi/Haryanvi songwriting — scripts and lyrics rooted in regional voice and rhythm.</p>
+      </article>
+      <article class="glass card reveal shadow-glass rounded-[1.75rem] p-7">
+        <span class="flex h-12 w-12 items-center justify-center rounded-2xl" style="background:#92400E;color:#fff"><i data-lucide="landmark" class="h-6 w-6"></i></span>
+        <h3 class="mt-5 text-lg font-bold">History &amp; Indic Studies</h3>
+        <p class="mt-1 text-sm font-semibold" style="color:var(--accent)">Maurya &amp; Gupta Archaeology</p>
+        <p class="mt-2 text-[15px]" style="color:var(--muted)">Studying Maurya and Gupta archaeology and classical Indic knowledge — the deep history beneath the platforms of today.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section id="faq" class="mx-auto max-w-4xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="faq-heading">
+    <div class="reveal">
+      <h2 id="faq-heading" class="text-3xl font-extrabold sm:text-4xl">Frequently Asked Questions</h2>
+      <p class="mt-3" style="color:var(--muted)">Quick answers about Keshav Pathak, his services and his ventures.</p>
+    </div>
+    <div class="mt-9 space-y-3" id="faqList">
+      <div class="faq-item glass reveal shadow-glass rounded-3xl">
+        <h3>
+          <button type="button" class="faq-btn flex min-h-[56px] w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+            Who is Keshav Pathak? <i data-lucide="chevron-down" class="faq-chev h-5 w-5 shrink-0" style="color:var(--accent)"></i>
+          </button>
+        </h3>
+        <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1"><div>
+          <p class="px-6 pb-5 text-[15px]" style="color:var(--muted)">Keshav Pathak (also Keshav Kumar Pathak) is a digital media architect, news editor and full-stack web builder based in Muzaffarpur, Bihar, India. He builds fast web platforms, newsroom ecosystems and hyperlocal commerce operations, and is associated with MRU INDIA TV, Abotani TV, a2eat.com and Manju Infotech.</p>
+        </div></div>
+      </div>
+      <div class="faq-item glass reveal shadow-glass rounded-3xl">
+        <h3>
+          <button type="button" class="faq-btn flex min-h-[56px] w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+            What digital media and web development services does Keshav Pathak offer? <i data-lucide="chevron-down" class="faq-chev h-5 w-5 shrink-0" style="color:var(--accent)"></i>
+          </button>
+        </h3>
+        <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2"><div>
+          <p class="px-6 pb-5 text-[15px]" style="color:var(--muted)">Keshav Pathak offers website and web-app development, WordPress builds, Flutter and Kotlin mobile apps, technical SEO and entity/schema architecture, newsroom publishing systems, hosting and DNS setup, and digital brand systems for media houses, MSMEs and local businesses.</p>
+        </div></div>
+      </div>
+      <div class="faq-item glass reveal shadow-glass rounded-3xl">
+        <h3>
+          <button type="button" class="faq-btn flex min-h-[56px] w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+            Which platforms and media ventures is Keshav Pathak associated with? <i data-lucide="chevron-down" class="faq-chev h-5 w-5 shrink-0" style="color:var(--accent)"></i>
+          </button>
+        </h3>
+        <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3"><div>
+          <p class="px-6 pb-5 text-[15px]" style="color:var(--muted)">He is News Editor at MRU INDIA TV, leads digital media branding, web performance and automation for Abotani TV (abotanitv.in), runs district operations and platform architecture for a2eat.com in Muzaffarpur, and delivers web services, hosting and technical SEO through Manju Infotech (manjuinfotech.in).</p>
+        </div></div>
+      </div>
+      <div class="faq-item glass reveal shadow-glass rounded-3xl">
+        <h3>
+          <button type="button" class="faq-btn flex min-h-[56px] w-full items-center justify-between gap-4 px-6 py-4 text-left text-base font-semibold" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+            How can I contact Keshav Pathak for web development, SEO, or media collaborations? <i data-lucide="chevron-down" class="faq-chev h-5 w-5 shrink-0" style="color:var(--accent)"></i>
+          </button>
+        </h3>
+        <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4"><div>
+          <p class="px-6 pb-5 text-[15px]" style="color:var(--muted)">Message Keshav Pathak on WhatsApp at +91 8825362388 or email keshavpathak259@gmail.com. He is also on X as @IamKeshavPathak and writes at keshaav-world.blogspot.com.</p>
+        </div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section id="contact" class="mx-auto max-w-6xl scroll-mt-28 px-5 py-14 sm:px-8" aria-labelledby="contact-heading">
+    <div class="glass-strong reveal shadow-glassLg rounded-[2rem] p-8 text-center sm:p-12">
+      <span class="mx-auto flex h-14 w-14 items-center justify-center rounded-2xl" style="background:#0A2540;color:#fff">
+        <i data-lucide="send" class="h-7 w-7"></i>
+      </span>
+      <h2 id="contact-heading" class="mt-6 text-3xl font-extrabold sm:text-4xl">Let's build something that ships</h2>
+      <p class="mx-auto mt-3 max-w-xl" style="color:var(--muted)">
+        A news platform, a website, an app, or a publishing system for your team —
+        talk to Keshav Pathak in Muzaffarpur. The fastest reply is on WhatsApp.
+      </p>
+      <div class="mt-8 flex flex-wrap justify-center gap-3">
+        <a href="https://wa.me/918825362388" target="_blank" rel="noopener"
+           class="btn-primary flex min-h-[52px] items-center gap-2 rounded-full px-7 font-semibold shadow-glass">
+          <i data-lucide="message-circle" class="h-5 w-5"></i> WhatsApp +91 8825362388
+        </a>
+        <a href="mailto:keshavpathak259@gmail.com"
+           class="glass shadow-glass flex min-h-[52px] items-center gap-2 rounded-full px-7 font-semibold">
+          <i data-lucide="mail" class="h-5 w-5"></i> keshavpathak259@gmail.com
+        </a>
+      </div>
+
+      <!-- Social strip. REPLACE_WITH_... hrefs are placeholders — swap in the real
+           YouTube / LinkedIn / GitHub / Instagram URLs before publishing. -->
+      <nav aria-label="Social profiles" class="mt-9 flex flex-wrap justify-center gap-2 text-sm font-semibold">
+        <a href="https://x.com/IamKeshavPathak" target="_blank" rel="noopener" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="at-sign" class="h-4 w-4" style="color:var(--accent)"></i> X @IamKeshavPathak</a>
+        <a href="https://keshaav-world.blogspot.com" target="_blank" rel="noopener" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="book-open" class="h-4 w-4" style="color:var(--accent)"></i> Blog</a>
+        <a href="https://www.youtube.com/@REPLACE_WITH_NOMADIC_BIHARI_HANDLE" target="_blank" rel="noopener" data-placeholder="youtube" title="Placeholder — replace with the real Nomadic Bihari YouTube URL before publishing" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="youtube" class="h-4 w-4" style="color:var(--accent)"></i> YouTube</a>
+        <a href="https://www.linkedin.com/in/REPLACE_WITH_LINKEDIN_USERNAME" target="_blank" rel="noopener" data-placeholder="linkedin" title="Placeholder — replace with the real LinkedIn URL before publishing" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="linkedin" class="h-4 w-4" style="color:var(--accent)"></i> LinkedIn</a>
+        <a href="https://github.com/REPLACE_WITH_GITHUB_USERNAME" target="_blank" rel="noopener" data-placeholder="github" title="Placeholder — replace with the real GitHub URL before publishing" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="github" class="h-4 w-4" style="color:var(--accent)"></i> GitHub</a>
+        <a href="https://www.instagram.com/REPLACE_WITH_INSTAGRAM_USERNAME" target="_blank" rel="noopener" data-placeholder="instagram" title="Placeholder — replace with the real Instagram URL before publishing" class="glass flex min-h-[44px] items-center gap-2 rounded-full px-4">
+          <i data-lucide="instagram" class="h-4 w-4" style="color:var(--accent)"></i> Instagram</a>
+      </nav>
+
+      <p class="mt-7 flex items-center justify-center gap-2 text-sm" style="color:var(--muted)">
+        <i data-lucide="map-pin" class="h-4 w-4"></i> Muzaffarpur, Bihar, India
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="mx-auto max-w-6xl px-5 pb-10 pt-2 sm:px-8">
+  <div class="flex flex-col items-center justify-between gap-4 border-t pt-7 text-sm sm:flex-row" style="border-color:var(--hairline);color:var(--muted)">
+    <p class="flex items-center gap-2.5 text-center sm:text-left">
+      <svg width="26" height="26" viewBox="0 0 64 64" aria-hidden="true" class="shrink-0">
+        <rect width="64" height="64" rx="15" fill="#0A2540"/>
+        <text x="32" y="43" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" letter-spacing="-1" fill="#FFFFFF" text-anchor="middle">KP</text>
+      </svg>
+      <span>© 2026 Keshav Pathak • Muzaffarpur, Bihar, India • Built with HTML5, Tailwind CSS &amp; Vanilla JS</span>
+    </p>
+    <nav aria-label="Footer" class="flex flex-wrap justify-center gap-x-5">
+      <a class="flex min-h-[36px] items-center" href="#about">About</a>
+      <a class="flex min-h-[36px] items-center" href="#ventures">Ventures</a>
+      <a class="flex min-h-[36px] items-center" href="#tools">Tools</a>
+      <a class="flex min-h-[36px] items-center" href="#media">Media</a>
+      <a class="flex min-h-[36px] items-center" href="#faq">FAQ</a>
+      <a class="flex min-h-[36px] items-center" href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- ============ MOBILE: floating bottom app-style tab bar ============ -->
+<nav aria-label="Mobile" class="fixed inset-x-3 bottom-3 z-50 md:hidden"
+     style="padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px))">
+  <div class="glass-strong shadow-glassLg grid grid-cols-5 rounded-[1.75rem] px-1 py-1.5">
+    <a href="#home" data-tab="home" class="tablink flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-3xl text-[11px] font-semibold">
+      <i data-lucide="home" class="h-5 w-5"></i>Home</a>
+    <a href="#ventures" data-tab="ventures" class="tablink flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-3xl text-[11px] font-semibold">
+      <i data-lucide="briefcase" class="h-5 w-5"></i>Ventures</a>
+    <a href="#tools" data-tab="tools" class="tablink flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-3xl text-[11px] font-semibold">
+      <i data-lucide="wrench" class="h-5 w-5"></i>Tools</a>
+    <a href="#media" data-tab="media" class="tablink flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-3xl text-[11px] font-semibold">
+      <i data-lucide="circle-play" class="h-5 w-5"></i>Media</a>
+    <a href="#contact" data-tab="contact" class="tablink flex min-h-[52px] flex-col items-center justify-center gap-0.5 rounded-3xl text-[11px] font-semibold">
+      <i data-lucide="message-circle" class="h-5 w-5"></i>Contact</a>
+  </div>
+</nav>
+
+<!-- Copy-email toast -->
+<div id="toast" class="glass-strong shadow-glassLg flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold" role="status" aria-live="polite">
+  <i data-lucide="circle-check" class="h-5 w-5" style="color:var(--accent2)"></i>
+  <span id="toastText">Email copied</span>
+</div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* Lucide icons (CDN is deferred; wait for it, but never block the page) */
+  function initIcons() {
+    if (window.lucide) window.lucide.createIcons();
+    syncThemeIcon();
+  }
+  if (document.readyState === 'complete') initIcons();
+  else window.addEventListener('load', initIcons);
+  document.addEventListener('DOMContentLoaded', initIcons);
+
+  /* Theme toggle — persisted in localStorage */
+  var root = document.documentElement;
+  function syncThemeIcon() {
+    /* Re-query each time: Lucide replaces <i> placeholders with <svg> */
+    var moon = document.getElementById('themeIconMoon');
+    var sun = document.getElementById('themeIconSun');
+    var dark = root.getAttribute('data-theme') === 'dark';
+    if (moon) moon.classList.toggle('hidden', dark);
+    if (sun) sun.classList.toggle('hidden', !dark);
+  }
+  syncThemeIcon();
+  var toggle = document.getElementById('themeToggle');
+  if (toggle) toggle.addEventListener('click', function () {
+    var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    root.setAttribute('data-theme', next);
+    try { localStorage.setItem('kp-theme', next); } catch (e) {}
+    syncThemeIcon();
+  });
+
+  /* Copy email + toast */
+  var EMAIL = 'keshavpathak259@gmail.com';
+  var toast = document.getElementById('toast');
+  var toastText = document.getElementById('toastText');
+  var toastTimer = null;
+  function showToast(msg) {
+    toastText.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toast.classList.remove('show'); }, 2600);
+  }
+  function fallbackCopy() {
+    var ta = document.createElement('textarea');
+    ta.value = EMAIL;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  }
+  var copyBtn = document.getElementById('copyEmailBtn');
+  if (copyBtn) copyBtn.addEventListener('click', function () {
+    function done(ok) { showToast(ok ? 'Email copied: ' + EMAIL : EMAIL); }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(EMAIL).then(function () { done(true); },
+        function () { done(fallbackCopy()); });
+    } else {
+      done(fallbackCopy());
+    }
+  });
+
+  /* Ventures category filter */
+  var filterBtns = document.querySelectorAll('.filter-btn');
+  var ventureCards = document.querySelectorAll('.venture-card');
+  var filterStatus = document.getElementById('filterStatus');
+  filterBtns.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      filterBtns.forEach(function (b) {
+        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+      });
+      var shown = 0;
+      ventureCards.forEach(function (card) {
+        var cats = (card.getAttribute('data-category') || '').split(' ');
+        var match = filter === 'all' || cats.indexOf(filter) !== -1;
+        card.classList.toggle('hide', !match);
+        if (match) shown++;
+      });
+      if (filterStatus) {
+        filterStatus.textContent = 'Showing ' + shown + ' of ' + ventureCards.length +
+          ' ventures' + (filter === 'all' ? '' : ' in ' + btn.textContent.trim());
+      }
+    });
+  });
+
+  /* FAQ accordion (one open at a time, keyboard accessible via native buttons) */
+  var items = document.querySelectorAll('.faq-item');
+  items.forEach(function (item) {
+    var btn = item.querySelector('.faq-btn');
+    btn.addEventListener('click', function () {
+      var wasOpen = item.classList.contains('open');
+      items.forEach(function (i) {
+        i.classList.remove('open');
+        i.querySelector('.faq-btn').setAttribute('aria-expanded', 'false');
+      });
+      if (!wasOpen) {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+  if (items.length) { /* open the first answer by default */
+    items[0].classList.add('open');
+    items[0].querySelector('.faq-btn').setAttribute('aria-expanded', 'true');
+  }
+
+  /* Scroll reveal (enhancement only — content is visible without it) */
+  var revealEls = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window) {
+    var ro = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) {
+        if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); }
+      });
+    }, { threshold: 0.1 });
+    revealEls.forEach(function (el) { ro.observe(el); });
+  } else {
+    revealEls.forEach(function (el) { el.classList.add('in'); });
+  }
+
+  /* Scrollspy: active state for nav pill + mobile tab bar */
+  var tabs = document.querySelectorAll('[data-tab]');
+  var navLinks = document.querySelectorAll('header .navlink');
+  function setActive(id) {
+    tabs.forEach(function (t) { t.classList.toggle('active', t.getAttribute('data-tab') === id); });
+    navLinks.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
+  }
+  if ('IntersectionObserver' in window) {
+    var so = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) setActive(e.target.id); });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    ['home', 'about', 'ventures', 'stack', 'tools', 'media', 'faq', 'contact'].forEach(function (id) {
+      var s = document.getElementById(id);
+      if (s) so.observe(s);
+    });
+  }
+  setActive('home');
+})();
+</script>
+</body>
+</html>
